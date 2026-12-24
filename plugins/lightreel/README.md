@@ -13,12 +13,10 @@ Ask Claude for a hook, a UGC script or an ad idea and it writes from memory. Wit
 - "Write a UGC script for our new protein bar."
 - "Break this video down shot by shot. [TikTok or Reel link]"
 
-## Install
+## Get started
 
-**Claude:** add the plugin, open its **Connectors** tab, press **Connect** and sign in with Google.
+Add the plugin, open its **Connectors** tab, press **Connect** and sign in with Google.
 
-**Claude Code:** run `/plugin install lightreel --marketplace lightreel-ai/tiktok-meta-ads-research`, then `/mcp` to sign in.
-
-**More about Lightreel:** [lightreel.ai/mcp](https://lightreel.ai/mcp?utm_source=claude&utm_medium=directory)
+**Using Claude Code, or want to see prices?** [lightreel.ai/mcp](https://lightreel.ai/mcp?utm_source=claude&utm_medium=directory)
 
 Your question goes to Lightreel to be answered. It never posts, messages anyone or changes your ad account. [Privacy](https://lightreel.ai/privacy)

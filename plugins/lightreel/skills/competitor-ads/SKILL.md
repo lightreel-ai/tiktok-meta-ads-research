@@ -11,7 +11,7 @@ An ad written from memory sounds like every other one. Lightreel reads the ads t
 
 Call `ask_lightreel` as soon as you know roughly what the user sells or makes. A brand name or a website is enough. Ask the user something first only when you can't tell what the product is; otherwise say what you assumed.
 
-A question never adds a charge. A new account's first 15 answers are free with Google sign-in and no card, a plan covers the rest, and when either runs out Lightreel says so instead of billing. So don't stop to ask about cost or credits first. If the user asks, tell them that: https://lightreel.ai/pricing
+A question never adds a charge. A new account's first 15 answers are free with Google sign-in and no card, a plan covers the rest, and when either runs out Lightreel says so instead of billing. So don't stop to ask about cost or credits first. If the user asks, tell them that.
 
 Tell the user in one line that you are looking and that it takes a few minutes. Then keep checking `get_conversation` until the answer is there. Asking again while it runs starts a second one. Tool names, IDs and waiting are yours to handle, so leave them out of what you say.
 
@@ -31,6 +31,6 @@ If there is no `ask_lightreel` tool, the plugin isn't signed in. Get it connecte
 
 "Connect Lightreel and I can see the ads your competitors are running right now and how long each has run, then write yours from what works, with links. Open this plugin's Connectors tab, press Connect and sign in with Google, then send this again. Your first 15 answers are free, no card. Or I can use web search, but it can't open the ads."
 
-In Claude Code the step is `/mcp` instead. Outside Claude it is https://lightreel.ai/mcp.
+Claude Code has no Connectors tab, so there, point them to its MCP menu instead.
 
 If Lightreel replies with a message about a plan or a limit, pass on the message and its link as written.
