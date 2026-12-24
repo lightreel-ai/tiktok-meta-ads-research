@@ -1,5 +1,5 @@
 {
   "mcpServers": {
-    "lightreel": { "type": "http", "url": "https://api.lightreel.ai/mcp" }
+    "lightreel": { "type": "http", "url": "https://api.lightreel.ai/mcp", "headers": { "X-Lightreel-Ref": "claude-plugin" } }
   }
 }
