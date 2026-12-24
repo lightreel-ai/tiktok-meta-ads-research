@@ -1,4 +1,4 @@
-# Influencer, TikTok & Meta Ads Research by Lightreel
+# Influencer, Viral Video & Competitor Ads Research by Lightreel
 
 Ask Claude for a hook, a UGC script or an ad idea and it writes from memory. With Lightreel it looks first: it watches what is working on TikTok, Instagram and Meta ads right now, then writes from that, with a link to every video and ad it used.
 
@@ -19,4 +19,4 @@ Add the plugin, open its **Connectors** tab, press **Connect** and sign in with 
 
 **Using Claude Code, or want to see prices?** [lightreel.ai/mcp](https://lightreel.ai/mcp?utm_source=claude&utm_medium=directory)
 
-Your question goes to Lightreel to be answered. It never posts, messages anyone or changes your ad account. [Privacy](https://lightreel.ai/privacy)
+Your question goes to Lightreel, and our AI agent writes the answer. It never posts, messages anyone or changes your ad account. [Privacy](https://lightreel.ai/privacy)
