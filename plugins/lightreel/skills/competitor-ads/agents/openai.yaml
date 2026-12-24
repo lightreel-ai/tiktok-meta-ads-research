@@ -1,0 +1,13 @@
+interface:
+  display_name: "Lightreel"
+  short_description: "See the ads your competitors run"
+  default_prompt: "Use $competitor-ads to show me what my competitors are running."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "lightreel"
+      description: "Lightreel research on TikTok, Instagram and Meta ads"
+      transport: "streamable_http"
+      url: "https://api.lightreel.ai/mcp"
+policy:
+  allow_implicit_invocation: true

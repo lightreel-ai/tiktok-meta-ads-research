@@ -1,0 +1,13 @@
+interface:
+  display_name: "Lightreel"
+  short_description: "Find influencers and UGC creators"
+  default_prompt: "Use $find-influencers to find UGC creators who fit my brand."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "lightreel"
+      description: "Lightreel research on TikTok, Instagram and Meta ads"
+      transport: "streamable_http"
+      url: "https://api.lightreel.ai/mcp"
+policy:
+  allow_implicit_invocation: true

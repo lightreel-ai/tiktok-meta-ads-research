@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "lightreel": { "type": "http", "url": "https://api.lightreel.ai/mcp" }
+  }
+}
