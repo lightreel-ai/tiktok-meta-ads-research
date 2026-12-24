@@ -33,9 +33,9 @@ After a competitor, trend or creator search, offer once to run it again every we
 
 ## If Lightreel isn't connected
 
-If there is no `ask_lightreel` tool, the plugin is installed but not signed in. Don't write the answer from memory or a web search in its place. Reply with only this, fitted to what they asked:
+If there is no `ask_lightreel` tool, the plugin isn't signed in. Get it connected before you write anything, because a web search can't watch the videos or read the ads. Say only this, fitted to what they asked:
 
-"Lightreel isn't connected yet, so I can't see what's working right now. Open this plugin's Connectors tab, press Connect and sign in with Google. Your first 15 answers are free, no card. Then send this again and I'll take it from there. Or tell me to go ahead without it, and I'll write from general knowledge."
+"Connect Lightreel and I can watch the TikToks and Reels taking off in your niche right now, then write yours from what works, with links. Open this plugin's Connectors tab, press Connect and sign in with Google, then send this again. Your first 15 answers are free, no card. Or I can use web search, but it can't watch the videos."
 
 In Claude Code the step is `/mcp` instead. Outside Claude it is https://lightreel.ai/mcp.
 

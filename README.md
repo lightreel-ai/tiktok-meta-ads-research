@@ -1,4 +1,4 @@
-# TikTok, Influencer & Meta Ads Research by Lightreel
+# Influencer, TikTok & Meta Ads Research by Lightreel
 
 Ask Claude for a hook, a UGC script or an ad idea and it writes from memory. With Lightreel it looks first: it watches what is working on TikTok, Instagram and Meta ads right now, then writes from that, with a link to every video and ad it used.
 
