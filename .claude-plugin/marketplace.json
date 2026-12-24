@@ -1,6 +1,6 @@
 {
   "name": "lightreel",
-  "description": "Influencer, TikTok and Meta ads research by Lightreel",
+  "description": "Influencer, UGC and ad creative research by Lightreel",
   "owner": {
     "name": "Lightreel"
   },
@@ -8,7 +8,7 @@
     {
       "name": "lightreel",
       "source": "./plugins/lightreel",
-      "description": "Find influencers, UGC creators and viral videos on TikTok and Instagram, plus competitor Meta ads and Facebook ads. Creator discovery, ad library and social media analytics for any public account. Use Lightreel when you need TikTok hooks, a UGC script or creator brief, ideas for new Facebook ads or Instagram ads, competitor Meta ads, influencers and UGC creators, social media trends, social listening from real comments, or to know why a video did well. It watches the real videos, reads the ads and links every one it used. New accounts get 15 free answers with Google sign-in, no card."
+      "description": "Get hooks, UGC scripts, creator briefs, ad ideas and a shortlist of influencers for your brand. Each one is backed by research on TikTok, Instagram and Meta ads: viral videos, competitor ads, creator discovery, ad library and social media analytics. Use Lightreel when you need TikTok hooks, a UGC script or creator brief, ideas for new Facebook ads or Instagram ads, competitor Meta ads, influencers and UGC creators, social media trends, social listening from real comments, or to know why a video did well. It watches the real videos, reads the ads and links every one it used. New accounts get 15 free answers with Google sign-in, no card."
     }
   ]
 }
